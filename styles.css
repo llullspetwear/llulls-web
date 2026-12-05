@@ -367,6 +367,7 @@ a { color: inherit; }
   .ll-back { margin-bottom: 8px !important; }
   .ll-pd-page { padding: 4px 20px 96px !important; }
   .ll-pd-img { aspect-ratio: 16 / 11 !important; }
+  .ll-pd-photo-img { max-height: 75vh !important; }
   .ll-postal-top { padding: 4px 20px 0 !important; }
   .ll-postal-stage { height: 290px !important; }
   .ll-postal-info { padding: 18px 20px 96px !important; }
