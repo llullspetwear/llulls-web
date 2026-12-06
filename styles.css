@@ -443,3 +443,6 @@ button:hover .ll-hero-fan-1{transform:translate(12%,-47%) rotate(12deg)}
   .ll-hero-fan-1{transform:translate(28%,-48%) rotate(8deg)}
   .ll-hero-fan-2{transform:translate(-50%,-50%) scale(1.08)}
 }
+
+/* Talla agotada */
+.ll-size-off{background:#F3F0EB !important;color:rgba(15,59,94,.35) !important;border:1px dashed rgba(15,59,94,.25) !important;cursor:not-allowed !important;text-decoration:line-through;position:relative}
