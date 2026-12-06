@@ -426,3 +426,20 @@ article:hover .ll-postal-front{transform:translate(-86%,-53%) rotate(-6deg)}
 .ll-gal-thumbs button{padding:0;border:1.5px solid transparent;border-radius:8px;overflow:hidden;aspect-ratio:1;cursor:pointer}
 .ll-gal-thumbs button.on{border-color:var(--llulls-navy)}
 .ll-gal-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Hero: abanico de 3 fotos dentro del mismo cuadrado */
+.ll-hero-fan{position:relative;width:100%;height:100%}
+.ll-hero-fan-card{position:absolute;top:50%;left:50%;width:40%;aspect-ratio:2/3;background:#fff;padding:5px;border-radius:6px;box-shadow:0 10px 22px rgba(15,17,23,.18);transition:transform 320ms cubic-bezier(.22,1,.36,1)}
+.ll-hero-fan-card img{width:100%;height:100%;object-fit:cover;border-radius:3px;display:block}
+.ll-hero-fan-0{transform:translate(-108%,-46%) rotate(-9deg)}
+.ll-hero-fan-1{transform:translate(8%,-46%) rotate(9deg)}
+.ll-hero-fan-2{transform:translate(-50%,-52%) scale(1.12);z-index:2}
+button:hover .ll-hero-fan-0{transform:translate(-112%,-47%) rotate(-12deg)}
+button:hover .ll-hero-fan-1{transform:translate(12%,-47%) rotate(12deg)}
+@media (max-width: 760px){
+  .ll-hero-fan-card{width:auto;height:76%}
+  .ll-hero-photo .ll-hero-fan-card img{object-position:center !important}
+  .ll-hero-fan-0{transform:translate(-128%,-48%) rotate(-8deg)}
+  .ll-hero-fan-1{transform:translate(28%,-48%) rotate(8deg)}
+  .ll-hero-fan-2{transform:translate(-50%,-50%) scale(1.08)}
+}
