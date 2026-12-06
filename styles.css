@@ -356,7 +356,7 @@ a { color: inherit; }
   .ll-h2 { font-size: 30px !important; line-height: 1.1 !important; }
   .ll-grid-head { margin-bottom: 20px !important; }
   .ll-products { gap: 20px !important; }
-  .ll-card-img { aspect-ratio: 16 / 11 !important; }
+  .ll-card-img { aspect-ratio: 3 / 2 !important; }
   .ll-card-body { padding: 16px 18px 18px !important; }
   .ll-card-title { font-size: 22px !important; }
   .ll-card-actions { margin-top: 14px !important; gap: 12px !important; }
@@ -410,3 +410,19 @@ a { color: inherit; }
 article:hover .ll-postal-back{transform:translate(-14%,-48%) rotate(10deg)}
 article:hover .ll-postal-front{transform:translate(-86%,-53%) rotate(-6deg)}
 .ll-postal-tag{position:absolute;top:14px;left:14px;z-index:2;background:#fff;color:var(--llulls-navy);font-size:11px;letter-spacing:.16em;font-weight:600;text-transform:uppercase;padding:6px 10px;border-radius:20px}
+
+/* Foto alternativa al pasar el ratón */
+.ll-card-hover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:0;transition:opacity 350ms}
+@media (hover:hover){ article:hover .ll-card-hover{opacity:1} }
+/* Galería de la ficha */
+.ll-gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:12px;scrollbar-width:none}
+.ll-gal-track::-webkit-scrollbar{display:none}
+.ll-gal-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;max-height:78vh}
+.ll-gal-slide img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.ll-gal-dots{display:flex;justify-content:center;gap:7px;margin:12px 0 10px}
+.ll-gal-dots span{width:7px;height:7px;border-radius:50%;background:rgba(15,59,94,.2);transition:all .2s}
+.ll-gal-dots span.on{background:var(--llulls-navy);width:20px;border-radius:4px}
+.ll-gal-thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.ll-gal-thumbs button{padding:0;border:1.5px solid transparent;border-radius:8px;overflow:hidden;aspect-ratio:1;cursor:pointer}
+.ll-gal-thumbs button.on{border-color:var(--llulls-navy)}
+.ll-gal-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
